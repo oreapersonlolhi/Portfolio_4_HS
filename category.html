@@ -38,9 +38,33 @@
         </p>
       </header>
 
+      <section id="music-videos" aria-labelledby="music-videos-title" hidden>
+        <h2 id="music-videos-title">Music Videos</h2>
+        <ol class="music-video-grid" role="list">
+          <li>
+            <a class="music-video-card" href="https://youtu.be/BbofFVabcfI" aria-label="Watch video 1 on YouTube">
+              <img src="https://i.ytimg.com/vi/BbofFVabcfI/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+              <span class="music-video-play" aria-hidden="true">▶</span>
+            </a>
+          </li>
+          <li>
+            <a class="music-video-card" href="https://youtu.be/9ekspUx5piM" aria-label="Watch video 2 on YouTube">
+              <img src="https://i.ytimg.com/vi/9ekspUx5piM/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+              <span class="music-video-play" aria-hidden="true">▶</span>
+            </a>
+          </li>
+          <li>
+            <a class="music-video-card" href="https://youtu.be/l_Yw_TsOAiA" aria-label="Watch video 3 on YouTube">
+              <img src="https://i.ytimg.com/vi/l_Yw_TsOAiA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+              <span class="music-video-play" aria-hidden="true">▶</span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
       <section class="project-grid" id="project-grid" aria-label="Projects"></section>
 
-      <footer>
+      <footer id="project-footer">
         <p>Choose a project to see more images.</p>
       </footer>
     </main>
@@ -61,7 +85,7 @@
         architecture: "Models, spatial studies, and physical pieces curated for admissions reviewers.",
         "electronic-engineering": "Hands-on circuit and prototype work showing systems thinking and making.",
         sports: "This category is ready for future sports work.",
-        music: "This category is ready for future music work."
+        music: "A selection of music videos from my portfolio."
       };
 
       document.title = `${titles[category] || "Portfolio Work"} | Heidi's Portfolio`;
@@ -141,6 +165,10 @@
       const projects = window.PORTFOLIO_PROJECTS.filter((project) => project.category === category);
       const orderKey = `project-order:${category}`;
       const grid = document.getElementById("project-grid");
+      if (category === "music") {
+        document.getElementById("music-videos").hidden = false;
+        document.getElementById("project-footer").hidden = projects.length === 0;
+      }
 
       function orderedProjects() {
         let savedOrder = [];
