@@ -141,6 +141,9 @@
         if (saved && images.includes(saved) && !hidden.has(saved)) {
           return saved;
         }
+        if (images.includes(project.cover) && !hidden.has(project.cover)) {
+          return project.cover;
+        }
         return images.find((image) => !hidden.has(image)) || project.cover;
       }
 
@@ -161,7 +164,21 @@
           .replaceAll("'", "&#039;");
       }
 
+      const architectureOrder = [
+        "motel-hotel", "church",
+        "highrise-building", "contemporary-museum",
+        "cradle-cafe", "dorm",
+        "forgotten-peak", "river-house",
+        "fallingwater", "villa-savoye",
+        "micro-shelter", "bloom-nest",
+        "bridge", "chinese-joint",
+        "golden-chinese-temple", "hide-away-cabin"
+      ];
       const projects = window.PORTFOLIO_PROJECTS.filter((project) => project.category === category);
+      if (category === "architecture") {
+        const ranks = new Map(architectureOrder.map((id, index) => [id, index]));
+        projects.sort((a, b) => (ranks.get(a.id) ?? ranks.size) - (ranks.get(b.id) ?? ranks.size));
+      }
       const orderKey = `project-order:${category}`;
       const grid = document.getElementById("project-grid");
       if (category === "music") {

@@ -39,7 +39,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/river-house/river-house-001.jpg",
+    "cover": "public/portfolio/full/river-house/river-house-010.jpg",
     "images": [
       "public/portfolio/full/river-house/river-house-001.jpg",
       "public/portfolio/full/river-house/river-house-002.jpg",
@@ -202,7 +202,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/highrise-building/highrise-building-001.jpg",
+    "cover": "public/portfolio/full/highrise-building/highrise-building-014.jpg",
     "images": [
       "public/portfolio/full/highrise-building/highrise-building-001.jpg",
       "public/portfolio/full/highrise-building/highrise-building-002.jpg",
@@ -306,7 +306,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/cradle-cafe/cradle-cafe-001.jpg",
+    "cover": "public/portfolio/full/cradle-cafe/cradle-cafe-023.jpg",
     "images": [
       "public/portfolio/full/cradle-cafe/cradle-cafe-001.jpg",
       "public/portfolio/full/cradle-cafe/cradle-cafe-002.jpg",
@@ -352,7 +352,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/church/church-001.jpg",
+    "cover": "public/portfolio/full/church/church-004.jpg",
     "images": [
       "public/portfolio/full/church/church-001.jpg",
       "public/portfolio/full/church/church-002.jpg",
