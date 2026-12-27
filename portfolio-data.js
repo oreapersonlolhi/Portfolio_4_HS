@@ -5,7 +5,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/micro-shelter/micro-shelter-001.jpg",
+    "cover": "public/portfolio/full/micro-shelter/micro-shelter-018.jpg",
     "images": [
       "public/portfolio/full/micro-shelter/micro-shelter-001.jpg",
       "public/portfolio/full/micro-shelter/micro-shelter-002.jpg",
@@ -39,7 +39,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/river-house/river-house-010.jpg",
+    "cover": "public/portfolio/full/river-house/river-house-014.png",
     "images": [
       "public/portfolio/full/river-house/river-house-001.jpg",
       "public/portfolio/full/river-house/river-house-002.jpg",
@@ -91,7 +91,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2025",
-    "cover": "public/portfolio/full/fallingwater/fallingwater-001.jpg",
+    "cover": "public/portfolio/full/fallingwater/fallingwater-007.jpg",
     "images": [
       "public/portfolio/full/fallingwater/fallingwater-001.jpg",
       "public/portfolio/full/fallingwater/fallingwater-002.jpg",
@@ -114,7 +114,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/forgotten-peak/forgotten-peak-001.jpg",
+    "cover": "public/portfolio/full/forgotten-peak/forgotten-peak-036.jpg",
     "images": [
       "public/portfolio/full/forgotten-peak/forgotten-peak-001.jpg",
       "public/portfolio/full/forgotten-peak/forgotten-peak-002.jpg",
@@ -202,7 +202,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/highrise-building/highrise-building-014.jpg",
+    "cover": "public/portfolio/full/highrise-building/highrise-building-022.jpg",
     "images": [
       "public/portfolio/full/highrise-building/highrise-building-001.jpg",
       "public/portfolio/full/highrise-building/highrise-building-002.jpg",
@@ -243,7 +243,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/motel-hotel/motel-hotel-001.jpg",
+    "cover": "public/portfolio/full/motel-hotel/motel-hotel-006.jpg",
     "images": [
       "public/portfolio/full/motel-hotel/motel-hotel-001.jpg",
       "public/portfolio/full/motel-hotel/motel-hotel-002.jpg",
@@ -556,7 +556,7 @@ window.PORTFOLIO_PROJECTS = [
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/hide-away-cabin/hide-away-cabin-001.jpg",
+    "cover": "public/portfolio/full/hide-away-cabin/hide-away-cabin-036.png",
     "images": [
       "public/portfolio/full/hide-away-cabin/hide-away-cabin-001.jpg",
       "public/portfolio/full/hide-away-cabin/hide-away-cabin-002.jpg",
