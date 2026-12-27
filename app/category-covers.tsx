@@ -8,7 +8,6 @@ const defaults: Cover[] = [
   { slug: "architecture", label: "Architecture", href: "/category.html?category=architecture", images: ["/portfolio/river-house.png"] },
   { slug: "electronic-engineering", label: "Electronic Engineering", href: "/category.html?category=electronic-engineering", images: ["/portfolio/circuits.jpg"] },
   { slug: "music", label: "Music", href: "/category.html?category=music", images: ["/portfolio/bloom-nest.jpg"] },
-  { slug: "sports", label: "Sports", href: "/category.html?category=sports", images: ["/portfolio/bridge.jpg"] },
 ];
 
 const projectImages = [
@@ -23,7 +22,6 @@ const projectImages = [
   ["Cradle-Cafe", "/portfolio/cradle-cafe.jpg"],
   ["Church", "/portfolio/church.jpg"],
   ["Dorm", "/portfolio/dorm.jpg"],
-  ["Freehand Sketches", "/portfolio/freehand-sketch.jpg"],
   ["Circuit Studies", "/portfolio/circuits.jpg"],
 ] as const;
 

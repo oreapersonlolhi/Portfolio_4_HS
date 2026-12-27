@@ -15,7 +15,6 @@
           <a href="index.html">Main Page</a>
           <a href="category.html?category=architecture">Architecture</a>
           <a href="category.html?category=electronic-engineering">Electronic Engineering</a>
-          <a href="category.html?category=sports">Sports</a>
           <a href="category.html?category=music">Music</a>
         </nav>
       </details>
@@ -74,19 +73,19 @@
     <script src="page-content-editor.js" defer></script>
     <script>
       const params = new URLSearchParams(window.location.search);
-      const category = params.get("category") || "architecture";
+      const requestedCategory = params.get("category");
       const titles = {
         architecture: "Architecture + Physical Work",
         "electronic-engineering": "Electronic Engineering",
-        sports: "Sports",
         music: "Music"
       };
       const copy = {
         architecture: "Models, spatial studies, and physical pieces curated for admissions reviewers.",
         "electronic-engineering": "Hands-on circuit and prototype work showing systems thinking and making.",
-        sports: "This category is ready for future sports work.",
         music: "A selection of music videos from my portfolio."
       };
+
+      const category = Object.hasOwn(titles, requestedCategory) ? requestedCategory : "architecture";
 
       document.title = `${titles[category] || "Portfolio Work"} | Heidi's Portfolio`;
       document.getElementById("category-title").textContent = titles[category] || "Portfolio Work";

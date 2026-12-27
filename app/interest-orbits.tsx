@@ -7,7 +7,6 @@ type Interest = { slug: string; title: string; description: string; images: stri
 const interests: Interest[] = [
   { slug: "architecture", title: "Architecture", description: "Spaces, models, structures, and the ideas that shape how people live.", images: ["/portfolio/river-house-2.jpg"], href: "/category.html?category=architecture" },
   { slug: "electronic-engineering", title: "Electronic Engineering", description: "Circuits, prototypes, and hands-on experiments with connected systems.", images: ["/portfolio/circuits.jpg"], href: "/category.html?category=electronic-engineering" },
-  { slug: "sports", title: "Sports", description: "Movement, teamwork, discipline, and the energy of being active.", images: ["/portfolio/bridge.jpg"], href: "/category.html?category=sports" },
   { slug: "music", title: "Music", description: "Rhythm, expression, listening, and the creative life beyond design.", images: ["/portfolio/bloom-nest.jpg"], href: "/category.html?category=music" },
 ];
 

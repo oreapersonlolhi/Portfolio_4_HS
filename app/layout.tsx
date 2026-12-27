@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Heidi's Portfolio",
   description:
-    "Heidi's personal portfolio of architecture, electronic engineering, sports, and music.",
+    "Heidi's personal portfolio of architecture, electronic engineering, and music.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",

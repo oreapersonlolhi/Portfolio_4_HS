@@ -498,26 +498,6 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
-    "id": "museum-study",
-    "title": "Something Like a Museum",
-    "category": "architecture",
-    "categoryLabel": "Architecture",
-    "year": "2026",
-    "cover": "public/portfolio/full/museum-study/museum-study-001.jpg",
-    "images": [
-      "public/portfolio/full/museum-study/museum-study-001.jpg",
-      "public/portfolio/full/museum-study/museum-study-002.jpg",
-      "public/portfolio/full/museum-study/museum-study-003.jpg",
-      "public/portfolio/full/museum-study/museum-study-004.jpg"
-    ],
-    "summary": "A museum-like spatial study exploring public entry, form, and the movement of visitors through a cultural building.",
-    "notes": [
-      "Compared views to understand how the massing reads from different approaches.",
-      "Thought about how a public building can guide people without feeling rigid.",
-      "Temporary caption: add the exhibition idea and any plan or circulation notes."
-    ]
-  },
-  {
     "id": "golden-chinese-temple",
     "title": "Golden Chinese Temple",
     "category": "architecture",
@@ -539,29 +519,6 @@ window.PORTFOLIO_PROJECTS = [
       "Observed how rooflines, color, and detail create a recognizable sacred building.",
       "Practiced translating architectural reference into a physical model.",
       "Temporary caption: add materials and what architectural details mattered most."
-    ]
-  },
-  {
-    "id": "popsicle-sticks",
-    "title": "Popsicle Sticks",
-    "category": "architecture",
-    "categoryLabel": "Architecture",
-    "year": "2026",
-    "cover": "public/portfolio/full/popsicle-sticks/popsicle-sticks-001.jpg",
-    "images": [
-      "public/portfolio/full/popsicle-sticks/popsicle-sticks-001.jpg",
-      "public/portfolio/full/popsicle-sticks/popsicle-sticks-002.jpg",
-      "public/portfolio/full/popsicle-sticks/popsicle-sticks-003.jpg",
-      "public/portfolio/full/popsicle-sticks/popsicle-sticks-004.jpg",
-      "public/portfolio/full/popsicle-sticks/popsicle-sticks-005.jpg",
-      "public/portfolio/full/popsicle-sticks/popsicle-sticks-006.jpg",
-      "public/portfolio/full/popsicle-sticks/popsicle-sticks-007.jpg"
-    ],
-    "summary": "A material construction exercise using repeated wood sticks to test structure, pattern, and assembly.",
-    "notes": [
-      "Used a simple material to explore rhythm, support, and craft.",
-      "Worked through the physical limits of repeated modules and glue-up construction.",
-      "Temporary caption: add the design goal, dimensions, and any mistakes you solved."
     ]
   },
   {
@@ -644,26 +601,6 @@ window.PORTFOLIO_PROJECTS = [
       "Explored how a small building can feel secluded but still carefully composed.",
       "Used model images to test form, openings, and the sense of enclosure.",
       "Temporary caption: add the site story and material choices when ready."
-    ]
-  },
-  {
-    "id": "freehand-sketch",
-    "title": "Freehand Sketches",
-    "category": "architecture",
-    "categoryLabel": "Architecture",
-    "year": "2026",
-    "cover": "public/portfolio/full/freehand-sketch/freehand-sketch-001.jpg",
-    "images": [
-      "public/portfolio/full/freehand-sketch/freehand-sketch-001.jpg",
-      "public/portfolio/full/freehand-sketch/freehand-sketch-002.jpg",
-      "public/portfolio/full/freehand-sketch/freehand-sketch-003.jpg",
-      "public/portfolio/full/freehand-sketch/freehand-sketch-004.jpg"
-    ],
-    "summary": "A chronological sketching study showing observation, line confidence, and form exploration.",
-    "notes": [
-      "Practiced drawing by hand to improve proportion and visual memory.",
-      "Used quick linework to capture structure before adding detail.",
-      "Kept the work loose enough to show process and decision-making."
     ]
   },
   {
