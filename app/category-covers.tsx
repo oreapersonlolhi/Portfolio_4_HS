@@ -7,7 +7,7 @@ type Cover = { slug: string; label: string; href: string; images: string[] };
 const defaults: Cover[] = [
   { slug: "architecture", label: "Architecture", href: "/category.html?category=architecture", images: ["/portfolio/river-house.png"] },
   { slug: "electronic-engineering", label: "Electronic Engineering", href: "/category.html?category=electronic-engineering", images: ["/portfolio/circuits.jpg"] },
-  { slug: "music", label: "Music", href: "/category.html?category=music", images: ["/portfolio/bloom-nest.jpg"] },
+  { slug: "music", label: "Music", href: "/category.html?category=music", images: ["/portfolio/music/mallets.png", "/portfolio/music/drums.png"] },
 ];
 
 const projectImages = [
@@ -40,7 +40,8 @@ export default function CategoryCovers() {
     setEditing(localStorage.getItem("portfolio-editor-mode") === "true");
     setCovers(defaults.map((cover) => {
       try {
-        const saved = JSON.parse(localStorage.getItem(`category-cover:${cover.slug}`) || "null");
+        const key = cover.slug === "music" ? "category-cover:music:percussion" : `category-cover:${cover.slug}`;
+        const saved = JSON.parse(localStorage.getItem(key) || "null");
         return Array.isArray(saved) && saved.length ? { ...cover, images: saved } : cover;
       } catch { return cover; }
     }));
@@ -86,7 +87,8 @@ export default function CategoryCovers() {
 
   function saveImages(slug: string, images: string[]) {
     if (!images.length) return;
-    localStorage.setItem(`category-cover:${slug}`, JSON.stringify(images));
+    const key = slug === "music" ? "category-cover:music:percussion" : `category-cover:${slug}`;
+    localStorage.setItem(key, JSON.stringify(images));
     setCovers((current) => current.map((cover) => cover.slug === slug ? { ...cover, images } : cover));
   }
 

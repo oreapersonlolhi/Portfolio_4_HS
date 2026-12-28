@@ -604,6 +604,29 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
+    "id": "airport",
+    "title": "Airport",
+    "category": "architecture",
+    "categoryLabel": "Architecture",
+    "year": "2026",
+    "cover": "public/portfolio/full/airport/airport-001.jpeg",
+    "images": [
+      "public/portfolio/full/airport/airport-001.jpeg",
+      "public/portfolio/full/airport/airport-002.jpeg",
+      "public/portfolio/full/airport/airport-003.jpeg",
+      "public/portfolio/full/airport/airport-004.jpeg",
+      "public/portfolio/full/airport/airport-005.jpeg",
+      "public/portfolio/full/airport/airport-006.jpeg",
+      "public/portfolio/full/airport/airport-007.jpeg",
+      "public/portfolio/full/airport/airport-008.png",
+      "public/portfolio/full/airport/airport-009.png",
+      "public/portfolio/full/airport/airport-010.png",
+      "public/portfolio/full/airport/airport-011.png"
+    ],
+    "summary": "An airport design study shown through model photos and construction details.",
+    "notes": []
+  },
+  {
     "id": "circuits",
     "title": "Circuit Studies",
     "category": "electronic-engineering",

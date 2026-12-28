@@ -41,8 +41,8 @@
         <h2 id="music-videos-title">Music Videos</h2>
         <ol class="music-video-grid" role="list">
           <li>
-            <a class="music-video-card" href="https://youtu.be/BbofFVabcfI" aria-label="Watch video 1 on YouTube">
-              <img src="https://i.ytimg.com/vi/BbofFVabcfI/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+            <a class="music-video-card" href="https://youtu.be/l_Yw_TsOAiA" aria-label="Watch video 1 on YouTube">
+              <img src="https://i.ytimg.com/vi/l_Yw_TsOAiA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
               <span class="music-video-play" aria-hidden="true">▶</span>
             </a>
           </li>
@@ -53,8 +53,8 @@
             </a>
           </li>
           <li>
-            <a class="music-video-card" href="https://youtu.be/l_Yw_TsOAiA" aria-label="Watch video 3 on YouTube">
-              <img src="https://i.ytimg.com/vi/l_Yw_TsOAiA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+            <a class="music-video-card" href="https://youtu.be/BbofFVabcfI" aria-label="Watch video 3 on YouTube">
+              <img src="https://i.ytimg.com/vi/BbofFVabcfI/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
               <span class="music-video-play" aria-hidden="true">▶</span>
             </a>
           </li>
@@ -168,11 +168,12 @@
         "church", "cradle-cafe",
         "river-house", "forgotten-peak",
         "hide-away-cabin", "dorm",
-        "motel-hotel", "micro-shelter",
-        "bloom-nest", "highrise-building",
-        "contemporary-museum", "villa-savoye",
-        "fallingwater", "bridge",
-        "chinese-joint", "golden-chinese-temple"
+        "airport", "motel-hotel",
+        "micro-shelter", "bloom-nest",
+        "highrise-building", "contemporary-museum",
+        "villa-savoye", "fallingwater",
+        "bridge", "chinese-joint",
+        "golden-chinese-temple"
       ];
       const projects = window.PORTFOLIO_PROJECTS.filter((project) => project.category === category);
       if (category === "architecture") {
@@ -196,7 +197,14 @@
         const byId = new Map(projects.map((project) => [project.id, project]));
         const ordered = savedOrder.map((id) => byId.get(id)).filter(Boolean);
         const included = new Set(ordered.map((project) => project.id));
-        return [...ordered, ...projects.filter((project) => !included.has(project.id))];
+        const combined = [...ordered, ...projects.filter((project) => !included.has(project.id))];
+        const airport = byId.get("airport");
+        if (airport && !included.has(airport.id)) {
+          const index = combined.indexOf(airport);
+          combined.splice(index, 1);
+          combined.splice(architectureOrder.indexOf(airport.id), 0, airport);
+        }
+        return combined;
       }
 
       function saveProjectOrder(ordered) {
