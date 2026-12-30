@@ -26,11 +26,11 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/micro-shelter/micro-shelter-017.png",
       "public/portfolio/full/micro-shelter/micro-shelter-018.jpg"
     ],
-    "summary": "A compact housing study exploring privacy, density, and livable space in a small urban footprint.",
+    "summary": "A compact housing study exploring privacy, density, and livable space in a small urban footprint. Developed the project through reference images, model views, and final presentation studies.",
     "notes": [
-      "Studied Hong Kong micro-living conditions and spatial constraints.",
-      "Tested how furniture, circulation, and daylight can make a small room feel usable.",
-      "Developed the project through reference images, model views, and final presentation studies."
+      "Making sub-divided flats more spacious",
+      "Made sure every necessity is there",
+      "This as made after actual research"
     ]
   },
   {
@@ -57,11 +57,11 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/river-house/river-house-014.png",
       "public/portfolio/full/river-house/river-house-015.png"
     ],
-    "summary": "A residential design that studies how a building can sit near water while keeping a calm connection to landscape.",
+    "summary": "A hidden vacation spot away from the constant bustle of the city where residents have a space to clear their minds.",
     "notes": [
-      "Explored massing, views, and the relationship between structure and terrain.",
-      "Used multiple views to test how the house meets the river edge.",
-      "Focused on balance between shelter, openness, and site movement."
+      "A riving flowing through the middle of the house",
+      "Wide expansive living areas and views",
+      "Dinner is placed right above a running river"
     ]
   },
   {
@@ -78,12 +78,8 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/villa-savoye/villa-savoye-004.jpg",
       "public/portfolio/full/villa-savoye/villa-savoye-005.jpg"
     ],
-    "summary": "A physical architecture study using plastic components to understand proportion, elevation, and modernist form.",
-    "notes": [
-      "Built from modular pieces to study planes, columns, and clean architectural geometry.",
-      "Observed how simple forms can create strong spatial rhythm.",
-      "Used the model as a way to learn from an important architectural precedent."
-    ]
+    "summary": "A plastic model of the Villa Savoye by Le Corbusier",
+    "notes": []
   },
   {
     "id": "fallingwater",
@@ -101,12 +97,8 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/fallingwater/fallingwater-006.jpg",
       "public/portfolio/full/fallingwater/fallingwater-007.jpg"
     ],
-    "summary": "A wood model study focused on layered horizontal forms, cantilevers, and the dialogue between building and nature.",
-    "notes": [
-      "Explored material warmth and structural layering through model construction.",
-      "Compared overlapping planes and supports to understand balance.",
-      "Practiced precision, patience, and assembly through a physical build."
-    ]
+    "summary": "A wood model of Falling water, by Frank Lloyd Wright",
+    "notes": []
   },
   {
     "id": "forgotten-peak",
@@ -170,9 +162,9 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "summary": "A school design concept considering learning spaces, circulation, and a memorable campus identity.",
     "notes": [
-      "Designed around how students move between public, shared, and quieter areas.",
-      "Explored how a school can feel both structured and welcoming.",
-      "Used the project to connect architecture with daily student experience."
+      "A high school and middle school in one",
+      "Access to the beach and ocean front",
+      "Weaves nature and learning together"
     ]
   },
   {
@@ -189,11 +181,11 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/contemporary-museum/contemporary-museum-004.jpg",
       "public/portfolio/full/contemporary-museum/contemporary-museum-005.jpg"
     ],
-    "summary": "A museum concept studying public space, exhibition flow, and the way visitors encounter art and architecture.",
+    "summary": "A museum playing with different texture and shapes. Making unique shadows and interplays with nature.",
     "notes": [
-      "Organized galleries and open areas around the visitor journey.",
-      "Considered how scale and light can make a museum feel calm but active.",
-      "Developed the project as both an architecture and art-viewing experience."
+      "Two dips in the roof where there are gardens",
+      "Windows are set at different angles to let in a pattern of sunligh",
+      "A whole rhythmic pattern of it all"
     ]
   },
   {
@@ -230,11 +222,11 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/highrise-building/highrise-building-024.jpg",
       "public/portfolio/full/highrise-building/highrise-building-025.jpg"
     ],
-    "summary": "A vertical architecture study exploring height, structure, and repeated spatial systems.",
+    "summary": "A high-rise building, using space to host a party of plants and flowers.",
     "notes": [
-      "Studied how a tall building can organize repeated floors while still feeling designed.",
-      "Explored proportion, facade rhythm, and the relationship between base and tower.",
-      "Used multiple views to compare the overall massing with smaller details."
+      "Garden terrace",
+      "Twisted structure provides an aesthetic effect",
+      "Drive through pick up and drop off area"
     ]
   },
   {
@@ -293,11 +285,11 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/motel-hotel/motel-hotel-046.jpg",
       "public/portfolio/full/motel-hotel/motel-hotel-047.jpg"
     ],
-    "summary": "A hospitality design study about rooms, circulation, privacy, and the feeling of arrival.",
+    "summary": "A motel in the middle of no where, providing warm food and a place to stay",
     "notes": [
-      "Considered how guests move from public entry spaces into more private rooms.",
-      "Tested repeated room modules and how they combine into a larger building.",
-      "Focused on making the project readable as both a plan and an experience."
+      "Has a gym",
+      "800 dollars per night",
+      "Perfect place to enjoy the scenery"
     ]
   },
   {
@@ -339,11 +331,11 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/cradle-cafe/cradle-cafe-029.jpg",
       "public/portfolio/full/cradle-cafe/cradle-cafe-030.jpg"
     ],
-    "summary": "A small public-space concept combining cafe atmosphere with a soft, welcoming architectural form.",
+    "summary": "A small cafe located in Venice, Italy, designed to withstand Venice's constant ebbing and flowing tides.",
     "notes": [
-      "Explored how a cafe can feel protected, warm, and open at the same time.",
-      "Used form and enclosure to suggest a calm place for gathering.",
-      "Balanced expressive shape with practical circulation and seating space."
+      "A small Cafe situated in Venice, designed to withstand flooding",
+      "Raised floor to avoid water",
+      "A cradle shape that transports peole back into their childhood story times"
     ]
   },
   {
@@ -384,11 +376,11 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/church/church-028.png",
       "public/portfolio/full/church/church-029.png"
     ],
-    "summary": "A sacred-space study focused on light, quietness, gathering, and architectural atmosphere.",
+    "summary": "A food inspired church where every visitor is welcomed warmly.",
     "notes": [
-      "Studied how height, openings, and simple forms can create a contemplative mood.",
-      "Explored procession and the relationship between entrance, seating, and focal space.",
-      "Used the project to practice designing emotional experience through architecture."
+      "This was inspired by a donut. You can see one 1/4 of a donut curving over another half",
+      "Light is let through the windows, displaying a dancing pattern of light and shadow",
+      "Provides a warm and comforting feeling"
     ]
   },
   {
@@ -429,9 +421,9 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "summary": "A student-housing concept exploring shared living, privacy, and daily routines.",
     "notes": [
-      "Organized spaces around the balance between individual rooms and common areas.",
-      "Considered how circulation can make a dorm feel social but not crowded.",
-      "Connected the project to boarding-school life and how students use space every day."
+      "Divided spaces for each person",
+      "Shared kitchen and living roon",
+      "High swooping ceiling creates a calming effect"
     ]
   },
   {
@@ -451,9 +443,9 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "summary": "A nature-inspired building concept exploring curved enclosure, gathering, and a soft structural identity.",
     "notes": [
-      "Used organic form language to study how a building can feel protective and open.",
-      "Compared exterior views and presentation images to refine the overall identity.",
-      "Temporary caption: add exact materials, site idea, and design challenge when ready."
+      "A bathroom that uses eco friendly materials",
+      "A terrace that allows homeless people a place to rest",
+      "The curves provide a calming sense"
     ]
   },
   {
@@ -473,9 +465,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "summary": "A structural study focused on spanning, support, and the visual rhythm of a crossing.",
     "notes": [
-      "Explored how repeated structural parts can create both strength and pattern.",
-      "Used multiple angles to show the bridge as an object and as a system.",
-      "Temporary caption: add span, materials, and construction process notes."
+      "This is a truss brigde made after a lot of research"
     ]
   },
   {
@@ -490,11 +480,9 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/chinese-joint/chinese-joint-002.jpg",
       "public/portfolio/full/chinese-joint/chinese-joint-003.jpg"
     ],
-    "summary": "A joinery-focused architectural detail study inspired by traditional construction connections.",
+    "summary": "A traditional Chinese joint",
     "notes": [
-      "Studied how small connection details can shape a larger structural language.",
-      "Focused on craft, fit, and the relationship between parts.",
-      "Temporary caption: add the specific joint type and what you learned from building it."
+      "In china, when there were no nails, they used elaborate structures such as these to connect things together"
     ]
   },
   {
@@ -514,12 +502,8 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/golden-chinese-temple/golden-chinese-temple-007.jpg",
       "public/portfolio/full/golden-chinese-temple/golden-chinese-temple-008.jpg"
     ],
-    "summary": "A temple model study examining ornament, symmetry, roof form, and cultural architectural references.",
-    "notes": [
-      "Observed how rooflines, color, and detail create a recognizable sacred building.",
-      "Practiced translating architectural reference into a physical model.",
-      "Temporary caption: add materials and what architectural details mattered most."
-    ]
+    "summary": "A tin model of a famous Chinese temple",
+    "notes": []
   },
   {
     "id": "moveable-lego",
@@ -598,9 +582,9 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "summary": "A compact retreat concept studying privacy, shelter, and a quiet relationship to its surroundings.",
     "notes": [
-      "Explored how a small building can feel secluded but still carefully composed.",
-      "Used model images to test form, openings, and the sense of enclosure.",
-      "Temporary caption: add the site story and material choices when ready."
+      "A cabin inspired by Hide Away Cabin Knysna",
+      "A colorful inlaid path",
+      "Beautiful views"
     ]
   },
   {
@@ -623,8 +607,12 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/airport/airport-010.png",
       "public/portfolio/full/airport/airport-011.png"
     ],
-    "summary": "An airport design study shown through model photos and construction details.",
-    "notes": []
+    "summary": "A airport with one side leading of into the city, and the otherside flowing into nature",
+    "notes": [
+      "4 terminals",
+      "New terminal 4",
+      "Really good view"
+    ]
   },
   {
     "id": "circuits",

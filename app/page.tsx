@@ -27,7 +27,7 @@ export default function Home() {
         <h1>Heidi&apos;s Portfolio</h1>
         <div className="story-copy story-copy-wide">
           <p>I&apos;m Heidi, a student designer and maker who enjoys turning ideas into spaces, objects, and working systems. I learn best by drawing, building, testing, and improving the details one decision at a time.</p>
-          <p>My interests move between architecture, electronic engineering, and music. They give me different ways to explore structure, experiment, and express ideas.</p>
+          <p>My interests include architecture, electrical engineering, sports, and music. They give me different ways to explore structure, experiment, and express ideas.</p>
         </div>
       </header>
 
