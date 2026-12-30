@@ -167,7 +167,7 @@
       const architectureOrder = [
         "church", "cradle-cafe",
         "river-house", "forgotten-peak",
-        "hide-away-cabin", "dorm",
+        "hide-away-cabin", "boat", "dorm",
         "airport", "motel-hotel",
         "micro-shelter", "bloom-nest",
         "highrise-building", "contemporary-museum",
@@ -199,11 +199,12 @@
         const ordered = savedOrder.map((id) => byId.get(id)).filter(Boolean);
         const included = new Set(ordered.map((project) => project.id));
         const combined = [...ordered, ...projects.filter((project) => !included.has(project.id))];
-        const airport = byId.get("airport");
-        if (airport && !included.has(airport.id)) {
-          const index = combined.indexOf(airport);
-          combined.splice(index, 1);
-          combined.splice(architectureOrder.indexOf(airport.id), 0, airport);
+        for (const id of ["boat", "airport"]) {
+          const project = byId.get(id);
+          if (project && !included.has(id)) {
+            combined.splice(combined.indexOf(project), 1);
+            combined.splice(architectureOrder.indexOf(id), 0, project);
+          }
         }
         return combined;
       }

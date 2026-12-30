@@ -169,7 +169,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     "id": "contemporary-museum",
-    "title": "Contemporary Museum",
+    "title": "Museum",
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
@@ -385,7 +385,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     "id": "dorm",
-    "title": "Something Like a Dorm",
+    "title": "Dorm",
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
@@ -585,6 +585,26 @@ window.PORTFOLIO_PROJECTS = [
       "A cabin inspired by Hide Away Cabin Knysna",
       "A colorful inlaid path",
       "Beautiful views"
+    ]
+  },
+  {
+    "id": "boat",
+    "title": "Boat",
+    "category": "architecture",
+    "categoryLabel": "Architecture",
+    "year": "2026",
+    "cover": "public/portfolio/full/boat/boat-003.png",
+    "images": [
+      "public/portfolio/full/boat/boat-001.png",
+      "public/portfolio/full/boat/boat-002.png",
+      "public/portfolio/full/boat/boat-003.png",
+      "public/portfolio/full/boat/boat-004.png",
+      "public/portfolio/full/boat/boat-005.png"
+    ],
+    "summary": "a water proof boat made of wood, inspired by a stringray.",
+    "notes": [
+      "the wings are made for balance when there is a storm, but also carries a resembelance to a stingrays wings.",
+      "will contain a house on top."
     ]
   },
   {

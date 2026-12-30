@@ -8,12 +8,13 @@ const projects = [
   ["villa-savoye", "Villa Savoye Plastic Set"],
   ["fallingwater", "Fallingwater Wood Set"],
   ["forgotten-peak", "Forgotten Peak Middle-High School"],
-  ["contemporary-museum", "Contemporary Museum"],
+  ["contemporary-museum", "Museum"],
   ["highrise-building", "Highrise Building"],
   ["motel-hotel", "Motel / Hotel"],
   ["cradle-cafe", "Cradle-Cafe"],
   ["church", "Church"],
-  ["dorm", "Something Like a Dorm"],
+  ["boat", "Boat"],
+  ["dorm", "Dorm"],
   ["circuits", "Circuit Studies"],
 ] as const;
 

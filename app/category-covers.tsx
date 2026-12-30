@@ -16,11 +16,12 @@ const projectImages = [
   ["Villa Savoye", "/portfolio/villa-savoye.jpg"],
   ["Fallingwater", "/portfolio/fallingwater.jpg"],
   ["Forgotten Peak", "/portfolio/forgotten-peak.jpg"],
-  ["Contemporary Museum", "/portfolio/contemporary-museum.jpg"],
+  ["Museum", "/portfolio/contemporary-museum.jpg"],
   ["Highrise Building", "/portfolio/highrise-building.jpg"],
   ["Motel / Hotel", "/portfolio/motel-hotel.jpg"],
   ["Cradle-Cafe", "/portfolio/cradle-cafe.jpg"],
   ["Church", "/portfolio/church.jpg"],
+  ["Boat", "/portfolio/full/boat/boat-003.png"],
   ["Dorm", "/portfolio/dorm.jpg"],
   ["Circuit Studies", "/portfolio/circuits.jpg"],
 ] as const;
