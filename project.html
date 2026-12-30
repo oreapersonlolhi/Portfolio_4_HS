@@ -34,7 +34,7 @@
       </footer>
     </main>
 
-    <script src="portfolio-data.js"></script>
+    <script src="portfolio-data.js?v=architecture-copy-2"></script>
     <script src="inline-editor.js" defer></script>
     <script src="page-content-editor.js" defer></script>
     <script>
@@ -44,8 +44,8 @@
       const savedImage = localStorage.getItem(`display-image:${project.id}`);
       const hiddenKey = `hidden-images:${project.id}`;
       const titleKey = `project-title:${project.id}`;
-      const summaryKey = `project-summary:${project.id}`;
-      const notesKey = `project-notes:${project.id}`;
+      const summaryKey = window.portfolioCopyKey(project, "summary");
+      const notesKey = window.portfolioCopyKey(project, "notes");
       const extraImagesKey = `extra-images:${project.id}`;
       let currentImage = savedImage || project.cover;
 

@@ -68,7 +68,7 @@
       </footer>
     </main>
 
-    <script src="portfolio-data.js"></script>
+    <script src="portfolio-data.js?v=architecture-copy-2"></script>
     <script src="inline-editor.js" defer></script>
     <script src="page-content-editor.js" defer></script>
     <script>
@@ -152,7 +152,7 @@
       }
 
       function projectSummary(project) {
-        return localStorage.getItem(`project-summary:${project.id}`) || project.summary;
+        return localStorage.getItem(window.portfolioCopyKey(project, "summary")) || project.summary;
       }
 
       function escapeHTML(value) {

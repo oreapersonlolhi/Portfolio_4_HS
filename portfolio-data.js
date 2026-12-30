@@ -27,6 +27,7 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/micro-shelter/micro-shelter-018.jpg"
     ],
     "summary": "A compact housing study exploring privacy, density, and livable space in a small urban footprint. Developed the project through reference images, model views, and final presentation studies.",
+    "notesRevision": 2,
     "notes": [
       "Making sub-divided flats more spacious",
       "Made sure every necessity is there",
@@ -162,6 +163,7 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/forgotten-peak/forgotten-peak-051.png"
     ],
     "summary": "A school design concept considering learning spaces, circulation, and a memorable campus identity.",
+    "notesRevision": 2,
     "notes": [
       "A high school and middle school in one",
       "Access to the beach and ocean front",
@@ -288,6 +290,7 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/motel-hotel/motel-hotel-047.jpg"
     ],
     "summary": "A motel in the middle of no where, providing warm food and a place to stay",
+    "notesRevision": 2,
     "notes": [
       "Has a gym",
       "800 dollars per night to live in the crests of rising waves",
@@ -583,6 +586,7 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/hide-away-cabin/hide-away-cabin-037.png"
     ],
     "summary": "A escape from the world where the surrounding forest provides a place to wander freely",
+    "summaryRevision": 2,
     "notes": [
       "A cabin inspired by Hide Away Cabin Knysna",
       "A colorful inlaid path",
@@ -604,6 +608,8 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/boat/boat-005.png"
     ],
     "summary": "A water proof boat made of wood, inspired by a stingray.",
+    "summaryRevision": 2,
+    "notesRevision": 2,
     "notes": [
       "The wings are made for balance when there is a storm, but also carries a resembelance to a stingray’s wings.",
       "Will contain a house on top."
@@ -630,6 +636,7 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/airport/airport-011.png"
     ],
     "summary": "A airport with one side leading of into the city, and the otherside flowing into nature",
+    "notesRevision": 2,
     "notes": [
       "4 terminals",
       "Newly opened terminal 5",
@@ -673,3 +680,10 @@ window.PORTFOLIO_PROJECTS = [
     ]
   }
 ];
+
+// Published copy updates start a new browser draft for the affected field.
+window.portfolioCopyKey = (project, field) => {
+  const key = `project-${field}:${project.id}`;
+  const revision = project[`${field}Revision`];
+  return revision ? `${key}:v${revision}` : key;
+};
