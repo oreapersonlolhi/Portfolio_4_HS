@@ -23,7 +23,7 @@ const projectImages = [
   ["Church", "/portfolio/church.jpg"],
   ["Boat", "/portfolio/full/boat/boat-003.png"],
   ["Dorm", "/portfolio/dorm.jpg"],
-  ["School dorm", "/portfolio/full/school-dorm/school-dorm-003.png"],
+  ["School Dorm Interior Design", "/portfolio/full/school-dorm/school-dorm-005.png"],
   ["Circuit Studies", "/portfolio/circuits.jpg"],
 ] as const;
 

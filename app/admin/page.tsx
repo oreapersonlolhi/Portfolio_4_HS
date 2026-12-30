@@ -15,7 +15,7 @@ const projects = [
   ["church", "Church"],
   ["boat", "Boat"],
   ["dorm", "Dorm"],
-  ["school-dorm", "School dorm"],
+  ["school-dorm", "School Dorm Interior Design"],
   ["circuits", "Circuit Studies"],
 ] as const;
 

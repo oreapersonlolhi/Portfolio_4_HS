@@ -507,7 +507,8 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/golden-chinese-temple/golden-chinese-temple-007.jpg",
       "public/portfolio/full/golden-chinese-temple/golden-chinese-temple-008.jpg"
     ],
-    "summary": "A tin model of a famous Chinese temple",
+    "summary": "A tin model of the The Pavilion of Prince Teng",
+    "summaryRevision": 2,
     "notes": []
   },
   {
@@ -646,11 +647,11 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     "id": "school-dorm",
-    "title": "School dorm",
+    "title": "School Dorm Interior Design",
     "category": "architecture",
     "categoryLabel": "Architecture",
     "year": "2026",
-    "cover": "public/portfolio/full/school-dorm/school-dorm-003.png",
+    "cover": "public/portfolio/full/school-dorm/school-dorm-005.png",
     "images": [
       "public/portfolio/full/school-dorm/school-dorm-001.png",
       "public/portfolio/full/school-dorm/school-dorm-002.png",
@@ -658,8 +659,14 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/school-dorm/school-dorm-004.png",
       "public/portfolio/full/school-dorm/school-dorm-005.png"
     ],
-    "summary": "My ideal dorm at school",
-    "notes": []
+    "summary": "This is how I would design my dorm at school.",
+    "summaryRevision": 2,
+    "notesRevision": 2,
+    "notes": [
+      "In such a stressful environment, students should have a place to relax, so there are beanbags.",
+      "There is a sofa with a window that makes the space feel bigger.",
+      "Everyone has their own personal space, but also has a place to connect with each other."
+    ]
   },
   {
     "id": "circuits",
