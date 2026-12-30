@@ -167,11 +167,11 @@
       const architectureOrder = [
         "church", "cradle-cafe",
         "river-house", "forgotten-peak",
-        "hide-away-cabin", "boat", "dorm",
+        "hide-away-cabin", "dorm",
         "airport", "motel-hotel",
         "micro-shelter", "bloom-nest",
         "highrise-building", "contemporary-museum",
-        "villa-savoye", "fallingwater",
+        "villa-savoye", "fallingwater", "boat",
         "bridge", "chinese-joint",
         "golden-chinese-temple"
       ];
@@ -180,8 +180,8 @@
         const ranks = new Map(architectureOrder.map((id, index) => [id, index]));
         projects.sort((a, b) => (ranks.get(a.id) ?? ranks.size) - (ranks.get(b.id) ?? ranks.size));
       }
-      // Start from the restored Architecture lineup before applying any new editor moves.
-      const orderKey = category === "architecture" ? "project-order:architecture:v2" : `project-order:${category}`;
+      // Start from the published Architecture lineup before applying any new editor moves.
+      const orderKey = category === "architecture" ? "project-order:architecture:v3" : `project-order:${category}`;
       const grid = document.getElementById("project-grid");
       if (category === "music") {
         document.getElementById("music-videos").hidden = false;
@@ -199,7 +199,7 @@
         const ordered = savedOrder.map((id) => byId.get(id)).filter(Boolean);
         const included = new Set(ordered.map((project) => project.id));
         const combined = [...ordered, ...projects.filter((project) => !included.has(project.id))];
-        for (const id of ["boat", "airport"]) {
+        for (const id of ["airport", "boat"]) {
           const project = byId.get(id);
           if (project && !included.has(id)) {
             combined.splice(combined.indexOf(project), 1);

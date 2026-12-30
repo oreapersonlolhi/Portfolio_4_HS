@@ -30,7 +30,8 @@ window.PORTFOLIO_PROJECTS = [
     "notes": [
       "Making sub-divided flats more spacious",
       "Made sure every necessity is there",
-      "This as made after actual research"
+      "This as made after actual research",
+      "This was inspired to make people living in these flats lives easier and more accesible"
     ]
   },
   {
@@ -164,7 +165,8 @@ window.PORTFOLIO_PROJECTS = [
     "notes": [
       "A high school and middle school in one",
       "Access to the beach and ocean front",
-      "Weaves nature and learning together"
+      "Weaves nature and learning together",
+      "This was inspired by a cake"
     ]
   },
   {
@@ -288,7 +290,7 @@ window.PORTFOLIO_PROJECTS = [
     "summary": "A motel in the middle of no where, providing warm food and a place to stay",
     "notes": [
       "Has a gym",
-      "800 dollars per night",
+      "800 dollars per night to live in the crests of rising waves",
       "Perfect place to enjoy the scenery"
     ]
   },
@@ -580,7 +582,7 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/hide-away-cabin/hide-away-cabin-036.png",
       "public/portfolio/full/hide-away-cabin/hide-away-cabin-037.png"
     ],
-    "summary": "A compact retreat concept studying privacy, shelter, and a quiet relationship to its surroundings.",
+    "summary": "A escape from the world where the surrounding forest provides a place to wander freely",
     "notes": [
       "A cabin inspired by Hide Away Cabin Knysna",
       "A colorful inlaid path",
@@ -601,10 +603,10 @@ window.PORTFOLIO_PROJECTS = [
       "public/portfolio/full/boat/boat-004.png",
       "public/portfolio/full/boat/boat-005.png"
     ],
-    "summary": "a water proof boat made of wood, inspired by a stringray.",
+    "summary": "A water proof boat made of wood, inspired by a stingray.",
     "notes": [
-      "the wings are made for balance when there is a storm, but also carries a resembelance to a stingrays wings.",
-      "will contain a house on top."
+      "The wings are made for balance when there is a storm, but also carries a resembelance to a stingray’s wings.",
+      "Will contain a house on top."
     ]
   },
   {
@@ -630,8 +632,9 @@ window.PORTFOLIO_PROJECTS = [
     "summary": "A airport with one side leading of into the city, and the otherside flowing into nature",
     "notes": [
       "4 terminals",
-      "New terminal 4",
-      "Really good view"
+      "Newly opened terminal 5",
+      "Flows out of the ground and up into the sky",
+      "Emulates the disruption you feel at an airport"
     ]
   },
   {
