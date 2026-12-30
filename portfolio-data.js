@@ -645,6 +645,23 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
+    "id": "school-dorm",
+    "title": "School dorm",
+    "category": "architecture",
+    "categoryLabel": "Architecture",
+    "year": "2026",
+    "cover": "public/portfolio/full/school-dorm/school-dorm-003.png",
+    "images": [
+      "public/portfolio/full/school-dorm/school-dorm-001.png",
+      "public/portfolio/full/school-dorm/school-dorm-002.png",
+      "public/portfolio/full/school-dorm/school-dorm-003.png",
+      "public/portfolio/full/school-dorm/school-dorm-004.png",
+      "public/portfolio/full/school-dorm/school-dorm-005.png"
+    ],
+    "summary": "My ideal dorm at school",
+    "notes": []
+  },
+  {
     "id": "circuits",
     "title": "Circuit Studies",
     "category": "electronic-engineering",
