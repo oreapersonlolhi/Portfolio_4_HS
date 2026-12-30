@@ -180,7 +180,8 @@
         const ranks = new Map(architectureOrder.map((id, index) => [id, index]));
         projects.sort((a, b) => (ranks.get(a.id) ?? ranks.size) - (ranks.get(b.id) ?? ranks.size));
       }
-      const orderKey = `project-order:${category}`;
+      // Start from the restored Architecture lineup before applying any new editor moves.
+      const orderKey = category === "architecture" ? "project-order:architecture:v2" : `project-order:${category}`;
       const grid = document.getElementById("project-grid");
       if (category === "music") {
         document.getElementById("music-videos").hidden = false;
